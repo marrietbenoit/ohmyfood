@@ -640,5 +640,111 @@
     transition: none;
   }
 }
+/***** Favorite heart animation *****/
+.favorite-heart {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.favorite-heart .favorite-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.favorite-heart .heart-icons {
+  position: relative;
+  width: 26px;
+  height: 26px;
+}
+.favorite-heart .heart-icons i {
+  position: absolute;
+  inset: 0;
+  font-size: 26px;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.favorite-heart .heart-outline {
+  color: var(--text-color);
+  opacity: 1;
+}
+.favorite-heart .heart-filled {
+  background: linear-gradient(var(--Secondaire-color), var(--Primaire-color));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  opacity: 0;
+  transform: scale(0.5);
+}
+.favorite-heart .favorite-checkbox:checked + .heart-icons .heart-outline {
+  opacity: 0;
+}
+.favorite-heart .favorite-checkbox:checked + .heart-icons .heart-filled {
+  opacity: 1;
+  transform: scale(1);
+}
+.favorite-heart:focus-within {
+  outline: 2px solid var(--Primaire-color);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .favorite-heart .heart-icons i {
+    transition: none;
+  }
+}
+/***** Homepage restaurant card interactions *****/
+#landingPage .Restaurants .cardContainer_card {
+  position: relative;
+}
+#landingPage .Restaurants .cardContainer_card .restaurant-link {
+  color: inherit;
+  text-decoration: none;
+}
+#landingPage .Restaurants .cardContainer_card .restaurant-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  cursor: pointer;
+  z-index: 1;
+}
+#landingPage .Restaurants .cardContainer_card .favorite-heart {
+  position: relative;
+  z-index: 2;
+}
+
+/***** Responsive restaurant card layout *****/
+#landingPage .container .Restaurants .Restaurants_cardContainer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  gap: 2rem;
+}
+#landingPage .container .Restaurants .Restaurants_cardContainer > div {
+  display: contents;
+}
+#landingPage .container .Restaurants .Restaurants_cardContainer .cardContainer {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 768px) {
+  #landingPage .container .Restaurants .Restaurants_cardContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/***** Mobile restaurant header spacing *****/
+@media screen and (max-width: 767px) {
+  #resto .header {
+    gap: 20px;
+  }
+}
 
 /*# sourceMappingURL=style.css.map */
