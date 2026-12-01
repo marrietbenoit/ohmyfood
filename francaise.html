@@ -1,33 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ohmyfood</title>
+    <title>À la française | Ohmyfood</title>
+    <meta name="description" content="Découvrez À la française à Cité Rouge et composez votre menu autour de spécialités gastronomiques françaises.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..800;1,800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
         integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/logo/ohmyfood@2x.svg">
 </head>
 
 <body id="resto">
 
     <header class="header">
-        <a href="index.html"><img class="arrow" src="images/Icons/arrow-left-solid.svg" alt=""></a>
-        <img src="images/logo/ohmyfood.png" alt="">
+        <a href="index.html" aria-label="Retour à l’accueil"><img class="arrow" src="images/Icons/arrow-left-solid.svg" alt=""></a>
+        <img src="images/logo/ohmyfood.png" alt="Ohmyfood">
     </header>
 
 
     <main class="container">
-        <section class="container_hero">
-            <img src="images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.jpg" alt="">
-        </section>
+        <div class="container_hero">
+            <img src="images/restaurants/toa-heftiba-DQKerTsQwi0-unsplash.webp" alt="">
+        </div>
 
 
 
@@ -35,16 +37,23 @@
         <section class="container_menu">
             <div class="container_menu_title">
                 <h1> À la française</h1>
-                <img class="icon" src="images/Icons/heart-regular.svg" alt="">
+                <label class="favorite-heart">
+                    <input type="checkbox" class="favorite-checkbox"
+                        aria-label="Ajouter À la française aux favoris">
+                    <span class="heart-icons" aria-hidden="true">
+                        <i class="fa-regular fa-heart heart-outline"></i>
+                        <i class="fa-solid fa-heart heart-filled"></i>
+                    </span>
+                </label>
             </div>
 
             <div class="container_menu_cards">
-                <h2>ENTREES</h2>
+                <h2>ENTRÉES</h2>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-1" aria-labelledby="francaise-title-1">
 <div class="card-txt">
-                    <h3 class="card-title">Fricassée d'escargots</h3>
+                    <h3 class="card-title" id="francaise-title-1">Fricassée d'escargots</h3>
                     <div>
                         <p>Au piment d'Espelette</p>
                         <p>25€</p>
@@ -53,12 +62,14 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+<label class="dish-label" for="francaise-dish-1"></label>
+</div>
+
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-2" aria-labelledby="francaise-title-2">
 <div class="card-txt">
-                    <h3 class="card-title">Foie gras de canard mi-cuit</h3>
+                    <h3 class="card-title" id="francaise-title-2">Foie gras de canard mi-cuit</h3>
                     <div>
                         <p>Et ses copeaux de truffe noire</p>
                         <p>35€</p>
@@ -67,12 +78,14 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+<label class="dish-label" for="francaise-dish-2"></label>
+</div>
+
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-3" aria-labelledby="francaise-title-3">
 <div class="card-txt">
-                    <h3 class="card-title">Œuf au plat</h3>
+                    <h3 class="card-title" id="francaise-title-3">Œuf au plat</h3>
                     <div>
                         <p>Assaisonné à la truffe sur lit de caviar</p>
                         <p>20€</p>
@@ -81,15 +94,17 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
+
+<label class="dish-label" for="francaise-dish-3"></label>
+</div>
             </div>
             <div class="container_menu_cards">
                 <h2>PLATS</h2>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-4" aria-labelledby="francaise-title-4">
 <div class="card-txt">
-                    <h3 class="card-title">Fricassée d'escargots</h3>
+                    <h3 class="card-title" id="francaise-title-4">Fricassée d'escargots</h3>
                     <div>
                         <p>Au piment d'Espelette</p>
                         <p>25€</p>
@@ -98,12 +113,14 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+<label class="dish-label" for="francaise-dish-4"></label>
+</div>
+
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-5" aria-labelledby="francaise-title-5">
 <div class="card-txt">
-                    <h3 class="card-title">Foie gras de canard mi-cuit</h3>
+                    <h3 class="card-title" id="francaise-title-5">Foie gras de canard mi-cuit</h3>
                     <div>
                         <p>Et ses copeaux de truffe noire</p>
                         <p>35€</p>
@@ -112,12 +129,14 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+<label class="dish-label" for="francaise-dish-5"></label>
+</div>
+
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-6" aria-labelledby="francaise-title-6">
 <div class="card-txt">
-                    <h3 class="card-title">Œuf au plat</h3>
+                    <h3 class="card-title" id="francaise-title-6">Œuf au plat</h3>
                     <div>
                         <p>Assaisonné à la truffe sur lit de caviar</p>
                         <p>20€</p>
@@ -126,15 +145,17 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
+
+<label class="dish-label" for="francaise-dish-6"></label>
+</div>
             </div>
             <div class="container_menu_cards">
                 <h2>DESSERTS</h2>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-7" aria-labelledby="francaise-title-7">
 <div class="card-txt">
-                    <h3 class="card-title">Fricassée d'escargots</h3>
+                    <h3 class="card-title" id="francaise-title-7">Fricassée d'escargots</h3>
                     <div>
                         <p>Au piment d'Espelette</p>
                         <p>25€</p>
@@ -143,12 +164,14 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+<label class="dish-label" for="francaise-dish-7"></label>
+</div>
+
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-8" aria-labelledby="francaise-title-8">
 <div class="card-txt">
-                    <h3 class="card-title">Foie gras de canard mi-cuit</h3>
+                    <h3 class="card-title" id="francaise-title-8">Foie gras de canard mi-cuit</h3>
                     <div>
                         <p>Et ses copeaux de truffe noire</p>
                         <p>35€</p>
@@ -157,12 +180,14 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
 
-                <label class="dish-card">
-    <input type="checkbox" class="dish-checkbox">
+<label class="dish-label" for="francaise-dish-8"></label>
+</div>
+
+                <div class="dish-card">
+    <input type="checkbox" class="dish-checkbox" id="francaise-dish-9" aria-labelledby="francaise-title-9">
 <div class="card-txt">
-                    <h3 class="card-title">Œuf au plat</h3>
+                    <h3 class="card-title" id="francaise-title-9">Œuf au plat</h3>
                     <div>
                         <p>Assaisonné à la truffe sur lit de caviar</p>
                         <p>20€</p>
@@ -171,7 +196,9 @@
     <span class="dish-check" aria-hidden="true">
         <i class="fa-solid fa-circle-check"></i>
     </span>
-</label>
+
+<label class="dish-label" for="francaise-dish-9"></label>
+</div>
             </div>
             <div class="container_btn">
                 <a href="#">Commander</a>
@@ -186,20 +213,20 @@
 
     <footer>
         <img id="footerLogo" src="images/logo/ohmyfood.png"
-            alt="Image of ohmyfood logo. Bold all in one lettering">
+            alt="Ohmyfood">
 
         <ul>
             <li>
                 <a href="#"><img src="images/Icons/utensils-solid1.svg" alt="">Proposer un
-                    retaurant</a>
+                    restaurant</a>
             </li>
             <li id="withMargin">
-                <a href="#"><img src="images/Icons/handshake-angle-solid (1).svg" alt="">DEvinire
+                <a href="#"><img src="images/Icons/handshake-angle-solid%20(1).svg" alt="">Devenir
                     Partenaire</a>
             </li>
 
             <li>
-                <a href="#">Mention légales</a>
+                <a href="#">Mentions légales</a>
             </li>
             <li>
                 <a href="#">Contact</a>
