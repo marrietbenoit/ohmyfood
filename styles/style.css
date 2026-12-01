@@ -5,7 +5,7 @@
 
 :root {
   --Primaire-color: #9356dc;
-  --Secondaire-color: #9356dc;
+  --Secondaire-color: #FF79DA;
   --Tertiaire-color: #99e2d0;
   --box-shaddow-color: #0000001a;
   --Footer-bg-color: #363636;
@@ -21,8 +21,6 @@
   margin: auto;
   padding: 0;
   /***** header *****/
-  /***** Main container *****/
-  /***** footer ****/
 }
 #landingPage header {
   display: flex;
@@ -33,19 +31,22 @@
 #landingPage header img {
   height: 40px;
 }
+#landingPage {
+  /***** Main container *****/
+}
 #landingPage .container {
   padding: 0;
   /***** reserve section *****/
-  /***** fonctionement *****/
 }
 #landingPage .container .Reserve {
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 100%;
-  height: 40dvh;
+  height: auto;
+  padding-bottom: 2rem;
+  background-color: var(--Section-bg-color);
   text-align: center;
-  /**** reservation ****/
 }
 #landingPage .container .Reserve_Location {
   width: 100%;
@@ -63,6 +64,9 @@
   height: 6dvh;
   background-color: var(--location-bg-color);
   border: none;
+}
+#landingPage .container .Reserve {
+  /**** reservation ****/
 }
 #landingPage .container .Reserve_reservation {
   display: flex;
@@ -90,11 +94,14 @@
   border-radius: 50px;
   background-image: linear-gradient(var(--Secondaire-color), var(--Primaire-color));
 }
+#landingPage .container {
+  /***** fonctionement *****/
+}
 #landingPage .container .Fonctionnement {
   display: flex;
-  height: 50dvh;
+  height: auto;
   flex-direction: column;
-  padding: 1rem;
+  padding: 1rem 1rem 3rem;
   gap: 1rem;
 }
 #landingPage .container .Fonctionnement_title {
@@ -115,9 +122,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  -webkit-text-size-adjust: auto;
-     -moz-text-size-adjust: auto;
-          text-size-adjust: auto;
+  text-size-adjust: auto;
   flex-wrap: wrap;
   gap: 2rem;
   color: var(--text-color);
@@ -176,8 +181,7 @@
 #landingPage .container .Restaurants div .cardContainer #bigPic {
   height: 30dvh;
   width: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 #landingPage .container .Restaurants div .cardContainer_card {
   display: flex;
@@ -217,6 +221,9 @@
   font-weight: 300;
   margin-top: 0;
 }
+#landingPage {
+  /***** footer ****/
+}
 #landingPage footer {
   display: flex;
   flex-direction: column;
@@ -253,8 +260,6 @@
   padding: 0;
   /***** header *****/
   /*** La palettte du gout ****/
-  /**** menu content ***/
-  /***** footer ****/
 }
 #resto .header {
   display: flex;
@@ -271,12 +276,13 @@
 #resto .header .arrow {
   height: 20px;
 }
+#resto {
+  /**** menu content ***/
+}
 #resto .container {
-  height: -moz-fit-content;
   height: fit-content;
   display: flex;
   flex-direction: column;
-  /*** order_btn ****/
 }
 #resto .container_hero {
   height: 30dvh;
@@ -311,12 +317,14 @@
   flex-direction: column;
   gap: 0.5rem;
   margin-bottom: 2rem;
-  /*** underline color and size ****/
 }
 #resto .container_menu_cards h2 {
   display: inline-block;
   position: relative;
   font-weight: 200;
+}
+#resto .container_menu_cards {
+  /*** underline color and size ****/
 }
 #resto .container_menu_cards h2::after {
   content: "";
@@ -350,6 +358,9 @@
   font-weight: 300;
   margin: 0;
 }
+#resto .container {
+  /*** order_btn ****/
+}
 #resto .container_btn {
   display: flex;
   justify-content: center;
@@ -367,6 +378,9 @@
   width: 40%;
   border-radius: 50px;
   background-image: linear-gradient(var(--Secondaire-color), var(--Primaire-color));
+}
+#resto {
+  /***** footer ****/
 }
 #resto footer {
   display: flex;
@@ -400,104 +414,231 @@
   height: 12px;
 }
 
-/**** media queries desktop ****/
+#landingPage .container .Reserve_reservation {
+  padding: 0 1rem;
+}
+#landingPage .container .Reserve_reservation h1 {
+  width: 100%;
+}
+#landingPage .container .Reserve_reservation #btn {
+  width: auto;
+  min-height: 50px;
+  padding: 0 1.25rem;
+}
+#landingPage .container .Fonctionnement_btnContainer_btn {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 64px;
+  padding: 0.75rem 1rem;
+  gap: 1rem;
+  flex-wrap: nowrap;
+  box-shadow: 0 4px 12px var(--box-shaddow-color);
+}
+#landingPage .container .Restaurants {
+  flex-direction: column;
+}
+#landingPage .container .Restaurants_cardContainer {
+  width: 100%;
+}
+#landingPage .container .Restaurants div .cardContainer {
+  width: 100%;
+  min-width: 0;
+}
+#landingPage .container .Restaurants div .cardContainer #bigPic {
+  height: 180px;
+}
+#landingPage .container .Restaurants div .cardContainer_card {
+  width: 100%;
+  overflow: hidden;
+}
+#landingPage .container .Restaurants div .cardContainer_card > img {
+  height: 180px;
+  object-fit: cover;
+}
+#landingPage .container .Restaurants div .cardContainer_card .card-content {
+  width: 100%;
+}
+#landingPage .container .Restaurants div .cardContainer_card .card-content .card-txt .heart, #landingPage .container .Restaurants div .cardContainer_card .card-content .card-txt .heartSolid {
+  width: 24px;
+  height: 24px;
+}
+
+/**** Responsive layout ****/
 @media only screen and (min-width: 768px) {
-  body .container .Reserve {
-    height: 35dvh;
-    background-color: var(--Section-bg-color);
-  }
-  body .container .Reserve h1 {
+  #landingPage .container .Reserve_reservation h1 {
     width: 100%;
     font-size: 40px;
   }
-  body .container .Reserve p {
-    font-size: large;
+  #landingPage .container .Reserve_reservation p {
+    font-size: 18px;
   }
-  body .container .Reserve #btn {
-    width: 200px;
+  #landingPage .container .Reserve_reservation #btn {
+    width: 220px;
   }
-  body .container .Fonctionnement {
-    height: 25dvh;
+  #landingPage .container .Fonctionnement {
+    padding: 2rem max(2rem, (100% - 1080px) / 2);
   }
-  body .container .Fonctionnement .Fonctionnement_title {
-    margin-left: 10rem;
-  }
-  body .container .Fonctionnement_btnContainer {
-    max-width: 80%;
-    text-align: center;
-    display: flex;
+  #landingPage .container .Fonctionnement_btnContainer {
     flex-direction: row;
-    align-self: center;
-    gap: 1rem;
-    color: var(--text-color);
-    border-radius: 25px;
+    gap: 1.5rem;
   }
-  body .container .Restaurants {
-    display: flex;
-    flex-wrap: wrap;
-    padding: 0 10rem;
-    background-color: var(--Section-bg-color);
+  #landingPage .container .Fonctionnement_btnContainer_btn {
+    flex: 1;
+    width: auto;
+    min-width: 0;
   }
-  body .container .Restaurants_cardContainer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-bottom: 2rem;
+  #landingPage .container .Restaurants {
+    padding: 2rem max(2rem, (100% - 1080px) / 2);
   }
-  body .container .Restaurants div {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
+  #landingPage .container .Restaurants .Restaurants_cardContainer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
   }
-  body .container .Restaurants div .cardContainer {
-    display: flex;
-    width: 80%;
-    text-decoration: none;
-    margin: 0 3rem 0.5rem 0;
-  }
-  body .container .Restaurants div .cardContainer_card {
-    display: flex;
-    flex-direction: column;
-    background-color: var(--white-color);
-    border-radius: 20px;
-  }
-  body .container .Restaurants div .cardContainer_card .card-content {
-    display: flex;
-    align-items: start;
-  }
-  body .container .Restaurants div .cardContainer_card .card-content .card-txt {
-    padding: 1rem;
-    display: flex;
-    align-items: start;
-    flex-direction: column;
-    color: var(--text-color);
-  }
-  body .container .Restaurants div .cardContainer_card .card-content .card-txt .card-title {
-    margin: 0;
-    padding: 0;
-  }
-  body .container .Restaurants div .cardContainer_card .card-content .card-txt p {
-    padding: 0;
-    margin: 0;
-  }
-  body footer {
-    display: flex;
+  #landingPage footer, #resto footer {
     flex-direction: row-reverse;
     justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 2rem;
-    padding-right: 5rem;
   }
-  body footer #footerLogo {
-    height: 25px;
-  }
-  body footer ul {
+  #landingPage footer ul, #resto footer ul {
     display: flex;
-    gap: 2.5rem;
+    flex-wrap: wrap;
+    gap: 1.5rem;
   }
-  body footer ul #withMargin {
-    margin-right: 2rem;
+}
+/***** Full-width footer *****/
+#landingPage,
+#resto {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+#landingPage footer,
+#resto footer {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/***** Restaurant image proportions *****/
+#landingPage .container .Restaurants .cardContainer_card > img,
+#landingPage .container .Restaurants #bigPic {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+#resto .container_hero {
+  height: 300px;
+}
+#resto .container_hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/***** Progressive menu animation *****/
+@keyframes menuAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
   }
-  body footer ul a {
-    font-size: 16px;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
-}/*# sourceMappingURL=style.css.map */
+}
+#resto .container_menu_cards {
+  animation: menuAppear 0.8s ease-out both;
+}
+#resto .container_menu_cards:nth-of-type(2) {
+  animation-delay: 0s;
+}
+#resto .container_menu_cards:nth-of-type(3) {
+  animation-delay: 0.3s;
+}
+#resto .container_menu_cards:nth-of-type(4) {
+  animation-delay: 0.6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #resto .container_menu_cards {
+    animation: none;
+  }
+}
+/***** Dish selection animation *****/
+#resto .dish-card {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  border-radius: 15px;
+  background-color: var(--white-color);
+  box-shadow: 0 0 20px var(--box-shaddow-color);
+  cursor: pointer;
+}
+#resto .dish-card .dish-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+#resto .dish-card .card-txt {
+  flex: 1;
+  min-width: 0;
+  box-shadow: none;
+}
+#resto .dish-card .card-txt h3,
+#resto .dish-card .card-txt div p:first-child {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#resto .dish-card .card-txt div {
+  gap: 10px;
+}
+#resto .dish-card .card-txt div p:last-child {
+  flex-shrink: 0;
+  font-weight: 700;
+}
+#resto .dish-card .dish-check {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 0;
+  flex-shrink: 0;
+  overflow: hidden;
+  background-color: var(--Tertiaire-color);
+  transition: width 0.4s ease;
+}
+#resto .dish-card .dish-check i {
+  color: white;
+  font-size: 24px;
+  transform: rotate(-180deg);
+  transition: transform 0.4s ease;
+}
+#resto .dish-card .dish-checkbox:checked ~ .dish-check {
+  width: 65px;
+}
+#resto .dish-card .dish-checkbox:checked ~ .dish-check i {
+  transform: rotate(0);
+}
+#resto .dish-card:focus-within {
+  outline: 2px solid var(--Primaire-color);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #resto .dish-card .dish-check,
+  #resto .dish-card .dish-check i {
+    transition: none;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
