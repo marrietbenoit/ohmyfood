@@ -618,8 +618,11 @@
   transition: width 0.4s ease;
 }
 #resto .dish-card .dish-check i {
-  color: white;
-  font-size: 24px;
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  background: url("../images/Icons/circle-check-solid.svg") center/contain no-repeat;
   transform: rotate(-180deg);
   transition: transform 0.4s ease;
 }
@@ -665,18 +668,19 @@
 .favorite-heart .heart-icons i {
   position: absolute;
   inset: 0;
-  font-size: 26px;
+  display: block;
+  width: 26px;
+  height: 26px;
   transition: opacity 0.5s ease, transform 0.5s ease;
 }
 .favorite-heart .heart-outline {
-  color: var(--text-color);
+  background-color: var(--text-color);
+  mask: url("../images/Icons/heart-regular.svg") center/contain no-repeat;
   opacity: 1;
 }
 .favorite-heart .heart-filled {
   background: linear-gradient(var(--Secondaire-color), var(--Primaire-color));
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
+  mask: url("../images/Icons/heart-solid.svg") center/contain no-repeat;
   opacity: 0;
   transform: scale(0.5);
 }
