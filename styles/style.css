@@ -675,12 +675,18 @@
 }
 .favorite-heart .heart-outline {
   background-color: var(--text-color);
-  mask: url("../images/Icons/heart-regular.svg") center/contain no-repeat;
+  mask-image: url("../images/Icons/heart-regular.svg");
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
   opacity: 1;
 }
 .favorite-heart .heart-filled {
   background: linear-gradient(var(--Secondaire-color), var(--Primaire-color));
-  mask: url("../images/Icons/heart-solid.svg") center/contain no-repeat;
+  mask-image: url("../images/Icons/heart-solid.svg");
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
   opacity: 0;
   transform: scale(0.5);
 }
